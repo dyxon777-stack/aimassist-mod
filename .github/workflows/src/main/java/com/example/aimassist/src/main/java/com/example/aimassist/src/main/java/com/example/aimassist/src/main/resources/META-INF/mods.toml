@@ -1,0 +1,12 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+
+[[mods]]
+modId="aimassist"
+version="1.0"
+displayName="AimAssist"
+logoFile=""
+credits=""
+authors=""
+description="AimAssist + TriggerBot mod for 1.16.5"
